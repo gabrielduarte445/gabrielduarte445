@@ -51,7 +51,6 @@
 
 ---
 
-### 📊 Estatísticas no GitHub
 
 ### 📊 Estatísticas no GitHub
 
