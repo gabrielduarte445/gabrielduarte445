@@ -34,7 +34,7 @@
 
 ### 🚀 Projetos em Destaque
 
-- **[Save & Share — Plataforma Web Sustentável](https://web.app):** Solução web que conecta estabelecimentos comerciais e consumidores para evitar o desperdício de alimentos. Atuei na liderança da equipe, prototipação (Figma) e desenvolvimento front-end responsivo integrado ao banco de dados (`HTML5`, `CSS3`, `JavaScript`, `Firebase`).
+- **[Save & Share — Plataforma Web Sustentável](https://save-share-6c89c.web.app/):** Solução web que conecta estabelecimentos comerciais e consumidores para evitar o desperdício de alimentos. Atuei na liderança da equipe, prototipação (Figma) e desenvolvimento front-end responsivo integrado ao banco de dados (`HTML5`, `CSS3`, `JavaScript`, `Firebase`).
 - **[Portal Institucional — Espaço Mulher São Gabriel](https://espacomulhersaogabriel.ong.br):** Site oficial responsivo desenvolvido para uma ONG no sertão baiano, com foco em acessibilidade, usabilidade e divulgação de iniciativas sociais (`HTML5`, `CSS3`, `JavaScript`, `Bootstrap`, `Figma`).
 
 ---
